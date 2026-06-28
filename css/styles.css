@@ -1,0 +1,294 @@
+/* ==========================================================================
+   RESET & ESTILOS GENERALES
+   ========================================================================== */
+   * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #0f111a; /* Fondo oscuro estilo cyber-otaku */
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+section {
+    margin-bottom: 60px;
+}
+
+h2 {
+    font-family: 'Permanent Marker', cursive;
+    color: #ff4a5a; /* Rojo Neón Neojaponés */
+    font-size: 2rem;
+    margin-bottom: 20px;
+    border-bottom: 2px dashed #3a3f58;
+    padding-bottom: 10px;
+}
+
+/* ==========================================================================
+   1. ENCABEZADO (Tipografía Externa)
+   ========================================================================== */
+.main-header {
+    background: linear-gradient(135deg, #1f1e2e 0%, #0a0912 100%);
+    text-align: center;
+    padding: 50px 20px;
+    border-bottom: 4px solid #ff4a5a;
+}
+
+.main-header h1 {
+    font-family: 'Permanent Marker', cursive;
+    font-size: 4rem;
+    color: #ff4a5a;
+    text-shadow: 3px 3px 0px #00e5ff; /* Sombra estilo glitch/anime */
+    letter-spacing: 2px;
+}
+
+.main-header .subtitle {
+    font-size: 1.2rem;
+    color: #b3b9d1;
+    font-weight: 300;
+    margin-top: 10px;
+    text-transform: uppercase;
+}
+
+/* ==========================================================================
+   2. SECCIÓN DE PRESENTACIÓN (Propiedades del Texto)
+   ========================================================================== */
+.presentation-section p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 1.1rem;
+    font-style: normal;
+    font-weight: 400;
+    text-align: justify;
+    text-align-last: left;
+    text-indent: 40px;
+    letter-spacing: 0.5px;
+    word-spacing: 2px;
+    line-height: 1.8;
+    text-decoration: none;
+    color: #e2e4ed;
+    margin-bottom: 20px;
+}
+
+.presentation-section p::first-line {
+    font-weight: 700;
+    color: #00e5ff; /* Color cian para resaltar el inicio */
+}
+
+/* ==========================================================================
+   3. SECCIÓN DE CATEGORÍAS (Lista Personalizada)
+   ========================================================================== */
+.anime-list {
+    list-style: none; /* Quitamos los puntos por defecto */
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.anime-list li {
+    background-color: #1a1c28;
+    padding: 12px 20px;
+    border-left: 5px solid #ff4a5a;
+    border-radius: 0 8px 8px 0;
+    font-weight: 700;
+    color: #b3b9d1;
+    transition: all 0.3s ease;
+}
+
+.anime-list li:hover {
+    background-color: #222538;
+    color: #00e5ff;
+    transform: translateX(5px);
+}
+
+/* ==========================================================================
+   4. TABLA DE INFORMACIÓN (Estilos de Tablas)
+   ========================================================================== */
+.anime-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #141622;
+    color: #ffffff;
+}
+
+.anime-table th, .anime-table td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+.anime-table th {
+    background-color: #ff4a5a;
+    color: #000000;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.anime-table border, 
+.anime-table th, 
+.anime-table td {
+    border: 1px solid #2a2d44;
+}
+
+/* Filas alternas (cebra) usando pseudoclases */
+.anime-table tbody tr:nth-child(even) {
+    background-color: #1c1e30;
+}
+
+.anime-table tbody tr:hover {
+    background-color: #252942;
+}
+
+/* ==========================================================================
+   8. DEMOSTRACIÓN DE VERTICAL ALIGN
+   ========================================================================== */
+.valign-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #141622;
+    border: 2px solid #00e5ff;
+}
+
+.valign-table td {
+    padding: 25px;
+    border: 1px solid #2a2d44;
+    width: 33.33%;
+}
+
+.align-top {
+    vertical-align: top;
+    background-color: #1a233a;
+    color: #00e5ff;
+}
+
+.align-middle {
+    vertical-align: middle;
+    background-color: #241c30;
+    color: #e066ff;
+}
+
+.align-bottom {
+    vertical-align: bottom;
+    background-color: #2d1a22;
+    color: #ff4a5a;
+}
+
+/* ==========================================================================
+   5. CAJA DESTACADA (Modelo de Cajas Completo)
+   ========================================================================== */
+.curiosity-box {
+    background-color: #1a1c28;
+    color: #ffffff;
+    
+    /* Demostración explícita del modelo de cajas */
+    content: "Dato Curioso"; 
+    padding: 30px;
+    margin: 40px 0;
+    
+    /* Bordes con estilos mixtos y redondeados */
+    border-width: 3px;
+    border-style: dotted dashed solid double; /* Estilos mixtos solicitados */
+    border-color: #00e5ff #ff4a5a #00e5ff #ff4a5a;
+    border-radius: 15px; 
+    
+    box-shadow: 0 5px 15px rgba(0, 229, 255, 0.1);
+}
+
+.curiosity-box h3 {
+    font-family: 'Permanent Marker', cursive;
+    color: #00e5ff;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+/* ==========================================================================
+   6. CAJA CON OVERFLOW
+   ========================================================================== */
+.overflow-box {
+    width: 300px;
+    height: 150px;
+    background-color: #141622;
+    border: 2px solid #ff4a5a;
+    padding: 15px;
+    color: #b3b9d1;
+    font-size: 0.9rem;
+    
+    /* Propiedad solicitada */
+    overflow: auto;
+}
+
+/* ==========================================================================
+   7. DEMOSTRACIÓN DE WHITE SPACE
+   ========================================================================== */
+.ws-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.ws-box {
+    flex: 1;
+    min-width: 280px;
+    background-color: #1a1c28;
+    border: 2px solid #3a3f58;
+    padding: 15px;
+    font-family: monospace;
+    color: #e2e4ed;
+}
+
+.ws-box.normal {
+    white-space: normal; /* Colapsa espacios y saltos */
+    border-color: #ff4a5a;
+}
+
+.ws-box.pre {
+    white-space: pre; /* Mantiene espacios y saltos textualmente */
+    border-color: #00e5ff;
+}
+
+/* ==========================================================================
+   9. DEMOSTRACIÓN DE COLAPSO DE MÁRGENES
+   ========================================================================== */
+.collapse-box {
+    background-color: #222538;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    border: 1px solid #ff4a5a;
+    
+    /* Configuración explícita del ejercicio */
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.box-1 {
+    background: linear-gradient(90deg, #ff4a5a, #222538);
+    color: #000;
+}
+
+.box-2 {
+    background: linear-gradient(90deg, #222538, #00e5ff);
+    color: #000;
+}
+
+/* ==========================================================================
+   PIE DE PÁGINA
+   ========================================================================== */
+.main-footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #0a0912;
+    border-top: 2px solid #3a3f58;
+    color: #626880;
+    font-size: 0.9rem;
